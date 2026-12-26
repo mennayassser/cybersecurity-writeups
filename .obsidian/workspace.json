@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dfir/redline/redline-writeup.md",
+                "file": "network/cybertalents missey.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "redline-writeup"
+              "title": "cybertalents missey"
             }
           }
         ]
@@ -189,5 +192,8 @@
     }
   },
   "active": "9acaa01659122f35",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "network/cybertalents arp-storm.md",
+    "network/cybertalents missey.md"
+  ]
 }
